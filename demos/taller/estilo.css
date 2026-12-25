@@ -1,0 +1,137 @@
+@font-face{font-family:"Big Shoulders";src:url(../../assets/fuentes/bigshoulders.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Barlow";src:url(../../assets/fuentes/barlow-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Barlow";src:url(../../assets/fuentes/barlow-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Cera";src:url(../../assets/fuentes/caveatbrush.woff2) format("woff2");font-display:swap}
+:root{--pared:#0f4f59;--pared-2:#176571;--goma:#141414;--tiza:#f2f1ec;--cera:#ffd21f;--papel:#f8edb8;--linea:#c9b96f;--rojo:#d6321f;--gris:#5d6568;--lado:clamp(18px,5vw,72px);--margen:max(var(--lado),calc((100vw - 1240px)/2 + var(--lado)))}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--tiza);color:#17191a;font:400 18px/1.5 "Barlow",sans-serif}
+h1,h2,p,dl,dd,figure{margin:0}
+h1,h2{font-family:"Big Shoulders",Impact,sans-serif;font-weight:900;line-height:.92;text-transform:uppercase;text-wrap:balance}
+img,svg{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit}
+button,select{font:inherit}
+:focus-visible{outline:3px solid var(--cera);outline-offset:3px}
+.caja{max-width:1240px;margin:0 auto;padding-inline:var(--lado)}
+.muestra{background:#0a3a42;color:#b6cdd1;font-size:14px;text-align:center;padding:7px 14px}
+.muestra a{color:#fff}
+.cab{position:absolute;left:0;right:0;z-index:4;display:flex;align-items:center;gap:28px;padding:22px var(--margen);color:#fff}
+.marca{font:800 31px/1 "Big Shoulders",Impact,sans-serif;text-transform:uppercase;text-decoration:none;margin-right:auto}
+.marca b{color:var(--cera);font-weight:800}
+.cab nav{display:flex;gap:26px}
+.cab nav a{text-decoration:none;font-weight:600;font-size:17px;border-bottom:2px solid transparent}
+.cab nav a:hover{border-color:var(--cera)}
+.tel,.boton{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;background:var(--cera);color:#141414;font-weight:600;text-decoration:none;border:0;cursor:pointer}
+.tel:hover,.boton:hover{background:#ffe066}
+
+/* Portada: la rueda */
+.rueda{position:relative;background:linear-gradient(180deg,var(--pared) 0,var(--pared-2) 78%,#8f9a98 78%,#aab2ae 100%);color:#fff;overflow:hidden;min-height:880px}
+.goma{position:absolute;width:min(1010px,74vw);aspect-ratio:1;right:max(-330px,-21.5vw);top:112px;filter:drop-shadow(-26px 34px 26px rgba(0,0,0,.45))}
+.goma img{position:absolute;inset:21% 21%;width:58%;height:58%;border-radius:50%;object-fit:cover}
+.goma svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+#gira{transform:rotate(calc(var(--g,-34)*1deg));transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.letras text{font:900 88px "Big Shoulders",Impact,sans-serif;fill:#e9e8e2;letter-spacing:3px}
+.finas text{font:700 23px "Big Shoulders",Impact,sans-serif;fill:#8e8e8a;letter-spacing:4px}
+.letras tspan,.finas tspan{transition:fill .15s}
+tspan.on{fill:var(--cera)}
+.cera path{fill:none;stroke:var(--cera);stroke-width:9;stroke-linecap:round;opacity:.0}
+.texto{position:relative;z-index:2;margin-left:var(--margen);width:min(500px,41vw);padding:170px 0 70px}
+.rueda h1{font-size:clamp(76px,10vw,150px);letter-spacing:-.01em}
+.sub{font-size:20px;max-width:25em;margin-top:14px;color:#dbe9eb}
+.codigo{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:28px}
+.codigo button{font:800 41px/1 "Big Shoulders",Impact,sans-serif;color:#fff;background:#0a3a42;border:0;padding:9px 11px 11px;cursor:pointer}
+.codigo i{font:800 40px/1 "Big Shoulders",Impact,sans-serif;opacity:.6}
+.codigo .dot{font-size:25px;min-height:64px}
+.codigo button:hover{background:#06272d}
+.codigo button[aria-pressed=true]{background:var(--cera);color:#141414}
+.explica{margin-top:16px;min-height:3.1em;font-size:19px;max-width:29em}
+.explica b{font-weight:600;color:var(--cera)}
+.medida{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px;padding:18px;background:var(--goma);max-width:500px}
+.medida label{font-size:15px;font-weight:600;color:#c3c6c5;display:grid;gap:5px}
+.medida select{height:48px;background:#262626;color:#fff;border:1px solid #4b4b4b;padding:0 10px;border-radius:0}
+.medida p{grid-column:1/3;font-size:15px;color:#c3c6c5;line-height:1.3;align-self:center}
+.medida p b{display:block;font:800 40px/1 "Big Shoulders",Impact,sans-serif;color:#fff;margin-top:4px}
+.medida .boton{padding:0 10px;text-align:center;line-height:1.15;font-size:16px;min-height:56px}
+
+/* Síntomas y orden de trabajo */
+.sintomas{padding:96px 0 104px;background:var(--tiza)}
+h2{font-size:clamp(46px,6.2vw,88px)}
+.dos{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(28px,5vw,76px);margin-top:40px;align-items:start}
+.lista{display:grid}
+.lista button{display:flex;align-items:center;gap:16px;text-align:left;background:none;border:0;border-top:2px solid #17191a;padding:15px 0;font-size:21px;font-weight:600;cursor:pointer;color:inherit}
+.lista button:last-child{border-bottom:2px solid #17191a}
+.lista button::before{content:"";width:26px;height:26px;border:2.5px solid #17191a;flex:none;background:#fff}
+.lista button:hover{color:var(--pared)}
+.lista button[aria-checked=true]::before{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Cpath d='M4 13c3 2 5 5 6 8C13 13 17 7 24 1' fill='none' stroke='%23d6321f' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E") center/120% no-repeat}
+.orden{position:relative;background:var(--papel);padding:26px 28px 30px;box-shadow:0 1px 0 #fff inset,8px 10px 0 #e4d58a,0 26px 44px -20px rgba(30,30,10,.5);transform:rotate(.6deg)}
+.orden::before{content:"";position:absolute;left:0;right:0;top:-7px;height:14px;background:radial-gradient(circle at 10px 7px,var(--tiza) 5px,transparent 5.6px) 0 0/22px 14px}
+.orden header{display:flex;justify-content:space-between;align-items:baseline;border-bottom:3px solid #17191a;padding-bottom:8px}
+.orden header b{font:800 29px/1 "Big Shoulders",Impact,sans-serif;text-transform:uppercase}
+.orden header span{color:var(--rojo);font:700 22px/1 "Big Shoulders",Impact,sans-serif;letter-spacing:.06em}
+.orden dl{display:grid;grid-template-columns:1.5fr 1fr}
+.orden dl>div{padding:10px 0 12px;border-bottom:1px solid var(--linea)}
+.orden dl>div:not(.ancho)+div:not(.ancho){border-left:1px solid var(--linea);padding-left:16px}
+.orden .ancho{grid-column:1/-1}
+.orden dt{font-size:14px;color:#6f6430}
+.orden dd{font-size:19px;font-weight:600;line-height:1.35;margin-top:2px}
+.orden .mano{font:400 31px/1.1 "Cera",cursive;color:#1c3f94}
+.orden .total{padding-right:170px}
+.orden .total dd{font:800 42px/1 "Big Shoulders",Impact,sans-serif}
+.sello{position:absolute;right:22px;bottom:104px;font:800 27px/1 "Big Shoulders",Impact,sans-serif;text-transform:uppercase;border:4px solid;padding:8px 12px;transform:rotate(-9deg);opacity:.82}
+.sello.si{color:#25723f}.sello.ojo{color:#b0690a}.sello.no{color:var(--rojo)}
+.boton.negro{background:var(--goma);color:#fff;margin-top:20px;width:100%}
+.boton.negro:hover{background:#000}
+
+/* Precios */
+.precios{background:var(--goma) url(img/herramientas.webp) center/cover;position:relative;color:#fff;padding:100px 0}
+.precios::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,14,14,.97) 0 48%,rgba(14,14,14,.72))}
+.precios .caja{position:relative}
+.precios table{border-collapse:collapse;width:min(760px,100%);margin-top:34px}
+.precios thead th{font-size:15px;font-weight:400;color:#b9bcbb;text-align:left;padding-bottom:8px}
+.precios tbody th{text-align:left;font-weight:600;font-size:22px;padding:13px 0}
+.precios tbody tr{border-top:1px solid #4a4a4a}
+.precios small{display:block;font-weight:400;font-size:16px;color:#b9bcbb}
+.precios td{white-space:nowrap;padding:13px 0 13px 18px}
+.precios td:nth-child(2){color:#b9bcbb}
+.precios td:last-child,.precios thead th:last-child{text-align:right}
+.precios td:last-child{font:800 31px/1 "Big Shoulders",Impact,sans-serif;color:var(--cera)}
+.letra{margin-top:24px;max-width:40em;color:#cfd1d0}
+
+/* El taller */
+.taller>img{width:100%;height:clamp(300px,56vw,760px);object-fit:cover;object-position:50% 40%}
+.taller .caja{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(28px,5vw,76px);align-items:start;padding-bottom:96px}
+.ficha{background:var(--pared);color:#fff;padding:clamp(28px,4.4vw,60px);margin-top:-120px;position:relative}
+.ficha h2{font-size:clamp(42px,5vw,70px)}
+.ficha p{margin-top:18px;font-size:19px}
+.horas{border-collapse:collapse;width:100%;margin-top:26px;font-size:17px}
+.horas caption{text-align:left;font-weight:600;padding-bottom:6px;color:var(--cera)}
+.horas td{border-top:1px solid #3c7c87;padding:9px 0;vertical-align:top}
+.horas td+td{text-align:right;padding-left:16px}
+.foso{padding-top:44px}
+.foso figcaption{font:400 30px/1.15 "Cera",cursive;color:#1c3f94;margin-top:14px}
+.pie{background:#0a0a0a;color:#a7aaa9;font-size:16px;padding:24px 0}
+.pie .caja{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+
+@media (max-width:1040px){
+  .cab nav{display:none}
+  .rueda{min-height:0;background:linear-gradient(180deg,var(--pared) 0,var(--pared-2) 100%);padding-bottom:0}
+  .rueda{display:flex;flex-direction:column}
+  .texto{display:contents}
+  .texto>*{margin-inline:var(--margen)}
+  .rueda h1{margin-top:104px;order:1}.sub{order:2}.goma{order:3}.codigo{order:4;position:relative;z-index:2}.explica{order:5}.medida{order:6;z-index:2}
+  .rueda h1{font-size:clamp(76px,23vw,150px)}
+  .goma{position:relative;right:auto;top:auto;width:150vw;max-width:none;margin:24px 0 -80vw -25vw;clip-path:inset(0 0 52% 0)}
+  .medida{max-width:none}
+  .dos,.taller .caja{grid-template-columns:1fr}
+  .sintomas,.precios{padding:66px 0 72px}
+  .ficha{margin-top:-60px}
+  .taller .caja{padding-bottom:56px}
+}
+@media (max-width:480px){
+  .codigo button{font-size:35px;padding:8px 9px 10px}.codigo .dot{font-size:21px;min-height:53px}.codigo i{font-size:30px}.codigo{gap:4px}
+  .orden{padding:22px 18px 24px}.orden .mano{font-size:27px}.sello{bottom:112px;right:14px;font-size:20px}.orden .total dd{font-size:34px}
+  .precios tbody th{font-size:19px}.precios td{padding-left:12px}.precios td:last-child{font-size:27px}
+  .lista button{font-size:19px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}#gira{transition:none}}

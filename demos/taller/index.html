@@ -2,94 +2,125 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; script-src 'none'; base-uri 'self'; form-action 'none'">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Ruedamaestra Taller Automotriz · Web de ejemplo</title>
-<meta name="description" content="Web de ejemplo de Alejo Web Studio para un taller mecánico ficticio.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{--graphite:#1F2328;--steel:#2C333A;--orange:#FF6B00;--fog:#C9D1D9;--paper:#F2F4F6}
-*{box-sizing:border-box;margin:0}
-body{font-family:Barlow,system-ui,sans-serif;background:var(--graphite);color:#fff;line-height:1.55;font-size:17px}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
-.demo{background:var(--orange);color:#1F2328;font-size:14px;text-align:center;padding:8px 16px;font-weight:600}
-.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
-.top{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
-.logo{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:26px;letter-spacing:.5px;text-decoration:none}
-.logo span{color:var(--orange)}
-.hero{position:relative;overflow:hidden;padding:56px 0 80px}
-.hero:after{content:"";position:absolute;right:-120px;top:0;bottom:0;width:46%;background:repeating-linear-gradient(-45deg,var(--orange) 0 26px,transparent 26px 52px);opacity:.9;clip-path:polygon(30% 0,100% 0,100% 100%,0 100%)}
-.hero .wrap{position:relative;z-index:1}
-h1{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:clamp(46px,8vw,96px);line-height:.95;max-width:11ch}
-.hero p{font-size:20px;color:var(--fog);max-width:36ch;margin:22px 0 30px}
-.btn{display:inline-block;background:var(--orange);color:#1F2328;font-weight:600;padding:14px 22px;text-decoration:none;border-radius:4px}
-.btn.line{background:transparent;color:#fff;border:2px solid #fff;margin-left:10px}
-.facts{display:flex;gap:40px;flex-wrap:wrap;margin-top:44px;color:var(--fog)}
-.facts strong{display:block;font-family:"Barlow Condensed",sans-serif;font-size:36px;color:#fff}
-section{padding:72px 0}
-.light{background:var(--paper);color:var(--graphite)}
-h2{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:44px;line-height:1;margin-bottom:28px}
-.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0}
-.list div{padding:22px 0;border-top:3px solid var(--graphite);margin-right:28px}
-.list h3{font-size:20px;margin-bottom:4px}
-.list p{color:#4A535C}
-.price{font-family:"Barlow Condensed",sans-serif;font-size:22px;color:var(--orange);font-weight:600}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px}
-.steps b{font-family:"Barlow Condensed",sans-serif;font-size:48px;color:var(--orange);display:block;line-height:1}
-.steps p{color:var(--fog)}
-.cta{background:var(--steel);border-left:8px solid var(--orange);padding:32px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-footer{padding:28px 0;color:var(--fog);font-size:15px;border-top:1px solid #3A424A}
-@media (max-width:700px){.hero:after{width:100%;opacity:.15;clip-path:none}.btn.line{margin:10px 0 0}}
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; script-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+<title>Ruedamaestra · Taller de barrio</title>
+<meta name="description" content="Web de ejemplo de un taller mecánico: explica qué pone en tu rueda, qué le puede pasar al coche y cuánto cuesta.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0f4f59">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fuentes/bigshoulders.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-<p class="demo">Web de ejemplo hecha por <a href="../../">Alejo Web Studio</a>. El taller es ficticio.</p>
-<div class="wrap top">
-  <a class="logo" href="#">RUEDA<span>MAESTRA</span></a>
-  <a class="btn" href="#cita">Pedir presupuesto</a>
-</div>
-<div class="hero">
-  <div class="wrap">
-    <h1>Tu auto, revisado y explicado.</h1>
-    <p>Diagnóstico por computadora, mecánica general y frenos. Te mandamos fotos de cada pieza antes de cambiarla.</p>
-    <a class="btn" href="#cita">Agendar revisión</a><a class="btn line" href="#servicios">Ver servicios</a>
-    <div class="facts"><div><strong>12 años</strong>en el barrio</div><div><strong>Garantía</strong>de 3 meses en cada arreglo</div><div><strong>Mismo día</strong>en cambios de aceite</div></div>
-  </div>
-</div>
+<p class="muestra">Web de ejemplo: el taller es inventado. <a href="../../">Hecha por Alejo Web Studio</a></p>
+<header class="cab">
+  <a class="marca" href="#arriba">Rueda<b>maestra</b></a>
+  <nav aria-label="Principal"><a href="#sintomas">¿Qué le pasa?</a><a href="#precios">Precios</a><a href="#taller">El taller</a></nav>
+  <a class="tel" href="https://wa.me/?text=Hola%2C%20quer%C3%ADa%20pedir%20hora%20para%20el%20coche." target="_blank" rel="noopener">Pedir hora</a>
+</header>
 
-<section class="light" id="servicios">
-  <div class="wrap">
-    <h2>Servicios</h2>
-    <div class="list">
-      <div><h3>Mantenimiento</h3><p>Aceite, filtros y revisión de 20 puntos.</p><p class="price">desde S/ 120</p></div>
-      <div><h3>Frenos</h3><p>Pastillas, discos y líquido. Prueba en ruta incluida.</p><p class="price">desde S/ 150</p></div>
-      <div><h3>Escáner y electricidad</h3><p>Leemos los códigos de falla y te explicamos qué significan.</p><p class="price">desde S/ 60</p></div>
-      <div><h3>Suspensión</h3><p>Amortiguadores, rótulas y alineación.</p><p class="price">a presupuesto</p></div>
+<main id="arriba">
+<section class="rueda" aria-labelledby="t-rueda">
+  <div class="goma" aria-hidden="true">
+    <img src="img/disco.webp" width="760" height="760" alt="" fetchpriority="high">
+    <svg viewBox="-500 -500 1000 1000" id="neumatico">
+      <defs>
+        <radialGradient id="flanco" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="500"><stop offset=".55" stop-color="#0c0c0c"/><stop offset=".62" stop-color="#242424"/><stop offset=".76" stop-color="#1b1b1b"/><stop offset=".9" stop-color="#2b2b2b"/><stop offset="1" stop-color="#0a0a0a"/></radialGradient>
+        <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f1f1ee"/><stop offset=".35" stop-color="#8c8f90"/><stop offset=".6" stop-color="#d7d8d6"/><stop offset="1" stop-color="#5d6162"/></linearGradient>
+        <path id="arco" d="M-372 0a372 372 0 0 1 744 0a372 372 0 0 1-744 0"/>
+        <path id="arco2" d="M-318 0a318 318 0 0 1 636 0a318 318 0 0 1-636 0"/>
+      </defs>
+      <g id="gira">
+        <circle r="488" fill="none" stroke="#0b0b0b" stroke-width="24"/>
+        <circle r="488" fill="none" stroke="#2c2c2c" stroke-width="22" stroke-dasharray="19 6.55"/>
+        <circle r="389" fill="none" stroke="url(#flanco)" stroke-width="176"/>
+        <g fill="none" stroke="#3a3a3a" stroke-width="2"><circle r="470"/><circle r="458"/><circle r="444"/><circle r="352"/></g>
+        <circle r="463" fill="none" stroke="#3a3a3a" stroke-width="7" stroke-dasharray="3 5"/>
+        <g class="letras"><text><textPath href="#arco" startOffset="25%" text-anchor="middle"><tspan data-k="ancho">195</tspan>/<tspan data-k="perfil">65</tspan> <tspan data-k="llanta">R15</tspan> <tspan data-k="carga">91</tspan><tspan data-k="vel">V</tspan></textPath></text>
+          <text><textPath href="#arco" startOffset="50%" text-anchor="middle">RUEDAMAESTRA</textPath></text><text><textPath href="#arco" startOffset="75%" text-anchor="middle">195/65 R15 91V</textPath></text><text><textPath href="#arco" startOffset="2%">RUEDA</textPath></text><text><textPath href="#arco" startOffset="98.5%" text-anchor="end">MAESTRA</textPath></text></g>
+        <g class="finas"><text><textPath href="#arco2" startOffset="25%" text-anchor="middle"><tspan data-k="dot">DOT 2324</tspan> · TUBELESS · RADIAL</textPath></text><text><textPath href="#arco2" startOffset="62%" text-anchor="middle">MAX LOAD 615 KG · MAX PRESS 350 KPA</textPath></text></g>
+      </g>
+      <circle r="298" fill="none" stroke="url(#metal)" stroke-width="13"/><circle r="288" fill="none" stroke="#101010" stroke-width="8"/>
+      <g class="cera"><path d="M-256-392c60-52 196-78 330-52 78 16 122 44 116 66-8 30-122 6-226 6-96 0-206 32-224 16-10-10-10-24 14-44" /></g>
+    </svg>
+  </div>
+  <div class="texto">
+    <h1 id="t-rueda">Lee tu rueda.</h1>
+    <p class="sub">Esos números del lateral dicen qué neumático necesita tu coche. Toca cada uno.</p>
+    <div class="codigo" role="group" aria-label="Código de ejemplo de un neumático">
+      <button type="button" data-k="ancho">195</button><i>/</i><button type="button" data-k="perfil">65</button><button type="button" data-k="llanta">R15</button><button type="button" data-k="carga">91</button><button type="button" data-k="vel">V</button><button type="button" data-k="dot" class="dot">DOT 2324</button>
+    </div>
+    <p class="explica" id="explica" role="status"></p>
+    <div class="medida">
+      <label>Ancho<select id="ancho"><option>165<option>175<option>185<option selected>195<option>205<option>215<option>225</select></label>
+      <label>Perfil<select id="perfil"><option>40<option>45<option>50<option>55<option>60<option selected>65<option>70</select></label>
+      <label>Llanta<select id="llanta"><option>14<option selected>15<option>16<option>17<option>18</select></label>
+      <p><span>Montada, equilibrada y con válvula</span><b id="precio-rueda"></b></p>
+      <a class="boton" id="pide-rueda" target="_blank" rel="noopener" href="#">Preguntar por la mía</a>
     </div>
   </div>
 </section>
 
-<section>
-  <div class="wrap">
-    <h2>Cómo trabajamos</h2>
-    <div class="steps">
-      <div><b>1</b><p>Nos escribes por WhatsApp con el modelo y el problema.</p></div>
-      <div><b>2</b><p>Revisamos el auto y te mandamos fotos y presupuesto cerrado.</p></div>
-      <div><b>3</b><p>Solo arreglamos lo que apruebas. Sin sorpresas en la factura.</p></div>
-      <div><b>4</b><p>Te entregamos el auto con las piezas viejas por si quieres verlas.</p></div>
+<section class="sintomas" id="sintomas" aria-labelledby="t-sint">
+  <div class="caja">
+    <h2 id="t-sint">¿Qué le pasa al coche?</h2>
+    <div class="dos">
+      <div class="lista" role="radiogroup" aria-label="Síntoma" id="lista"></div>
+      <article class="orden" aria-live="polite">
+        <header><b>Orden de trabajo</b><span id="o-num"></span></header>
+        <dl>
+          <div class="ancho"><dt>El cliente dice</dt><dd id="o-dice" class="mano"></dd></div>
+          <div class="ancho"><dt>Suele ser</dt><dd id="o-causa"></dd></div>
+          <div><dt>¿Puedo seguir circulando?</dt><dd id="o-sigue"></dd></div>
+          <div><dt>Tiempo</dt><dd id="o-tiempo"></dd></div>
+          <div class="ancho"><dt>Qué hacemos</dt><dd id="o-hace"></dd></div>
+          <div class="ancho total"><dt>Orientativo, con IVA y mano de obra</dt><dd id="o-precio"></dd></div>
+        </dl>
+        <p class="sello" id="o-sello" aria-hidden="true"></p>
+        <a class="boton negro" id="o-enviar" target="_blank" rel="noopener" href="#">Mandar esta orden por WhatsApp</a>
+      </article>
     </div>
   </div>
 </section>
 
-<div class="wrap" id="cita">
-  <div class="cta">
-    <div><h2 style="margin:0">¿Te suena raro el auto?</h2><p style="color:var(--fog)">Lunes a sábado de 8:00 a 18:00. Aquí iría la dirección real y el mapa.</p></div>
-    <a class="btn" href="#">Escribir por WhatsApp</a>
+<section class="precios" id="precios" aria-labelledby="t-precios">
+  <div class="caja">
+    <h2 id="t-precios">Lo que más hacemos</h2>
+    <table>
+      <thead><tr><th scope="col">Trabajo</th><th scope="col">Tiempo</th><th scope="col">Desde</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Aceite y filtro</th><td>45 min</td><td>69 €</td></tr>
+        <tr><th scope="row">Revisión antes de la ITV <small>Si va a fallar algo, te lo decimos antes que ellos.</small></th><td>30 min</td><td>29 €</td></tr>
+        <tr><th scope="row">Pastillas de freno delanteras</th><td>1 h 30</td><td>89 €</td></tr>
+        <tr><th scope="row">Batería nueva, montada</th><td>20 min</td><td>95 €</td></tr>
+        <tr><th scope="row">Alineado de dirección</th><td>45 min</td><td>49 €</td></tr>
+        <tr><th scope="row">Carga de aire acondicionado</th><td>1 h</td><td>59 €</td></tr>
+        <tr><th scope="row">Correa de distribución</th><td>1 día</td><td>320 €</td></tr>
+        <tr><th scope="row">Embrague</th><td>1 día</td><td>390 €</td></tr>
+      </tbody>
+    </table>
+    <p class="letra">Con IVA y mano de obra, para un turismo normal. Antes de tocar nada te damos el precio final por escrito y tú decides.</p>
   </div>
-</div>
-<footer><div class="wrap" style="margin-top:40px">Ruedamaestra · negocio ficticio de ejemplo · Diseño: <a href="../../">Alejo Web Studio</a></div></footer>
+</section>
+
+<section class="taller" id="taller" aria-labelledby="t-taller">
+  <img src="img/taller.webp" width="1600" height="947" loading="lazy" alt="Taller de neumáticos con la pared azul llena de ruedas y herramientas">
+  <div class="caja">
+    <div class="ficha">
+      <h2 id="t-taller">Cuatro elevadores y ningún comercial</h2>
+      <p>Hablas con quien va a meter las manos en tu coche. Si hay que cambiar una pieza, te mandamos la foto antes y te guardamos la vieja por si la quieres ver.</p>
+      <p>No tenemos sala de espera con revistas. Tenemos una mesa, café y la radio puesta.</p>
+      <table class="horas"><caption>Cuándo estamos</caption><tbody><tr><td>Lunes a viernes</td><td>8:00 – 13:30 y 15:30 – 19:00</td></tr><tr><td>Sábado</td><td>9:00 – 13:00</td></tr><tr><td>Agosto</td><td>abierto, menos la semana del 15</td></tr></tbody></table>
+    </div>
+    <figure class="foso">
+      <img src="img/foso.webp" width="1400" height="934" loading="lazy" alt="Interior de un taller pequeño con foso, bidones azules y herramientas en la pared">
+      <figcaption>Carrer de l’Oli, 40. Se entra por el vado.</figcaption>
+    </figure>
+  </div>
+</section>
+</main>
+<footer class="pie"><div class="caja"><p>Ruedamaestra · Carrer de l’Oli, 40</p><p><a href="../../">Web de ejemplo de Alejo Web Studio</a></p></div></footer>
+<script src="taller.js"></script>
 </body>
 </html>
