@@ -1,0 +1,105 @@
+@font-face{font-family:"Caslon C";src:url(../../assets/fuentes/caslonc.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Caslon";src:url(../../assets/fuentes/caslon-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Caslon";src:url(../../assets/fuentes/caslon-400i.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Caslon";src:url(../../assets/fuentes/caslon-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--mesa:#e3e6e1;--papel:#fff;--tinta:#16191c;--gris:#5a6065;--marca:#fff17a;--balduque:#c1121f;--linea:#c9cdc8;--lado:clamp(20px,5.4vw,80px);--margen:max(var(--lado),calc((100vw - 1260px)/2 + var(--lado)))}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papel);color:var(--tinta);font:400 17.5px/1.62 "Caslon",Georgia,serif}
+h1,h2,p,ul,dl,dd,fieldset,legend{margin:0;padding:0}
+h1,h2{font-family:"Caslon C",Georgia,serif;font-weight:400;line-height:.94;letter-spacing:-.018em;text-wrap:balance}
+h2{font-size:clamp(44px,6vw,88px)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:4px}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--balduque);outline-offset:3px}
+.caja{max-width:1260px;margin-inline:auto;padding-inline:var(--lado)}
+.muestra{background:var(--tinta);color:#b9bdb9;font-size:13.5px;text-align:center;padding:7px 14px}
+.muestra a{color:#fff}
+.cab{background:var(--mesa);display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:26px var(--margen) 0}
+.marca{font:500 34px/1 "Caslon C",serif;text-decoration:none;letter-spacing:-.01em;white-space:nowrap}
+.cab nav{display:flex;gap:26px;font-size:17px}
+.cab nav a{text-decoration:none}.cab nav a:hover{text-decoration:underline}
+
+/* Portada: el papel y la nota al margen */
+.letra{background:var(--mesa);padding:54px var(--margen) 92px;display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(30px,4.6vw,72px);align-items:center}
+h1{font-size:clamp(62px,8vw,124px);line-height:.88}
+.titular p{margin-top:26px;font-size:19.5px;max-width:23em}
+.papeles{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
+.papeles button,.hechos button{background:transparent;border:1.5px solid var(--tinta);padding:9px 16px 10px;cursor:pointer;line-height:1.2}
+.papeles button:hover,.hechos button:hover{background:#fff}
+.papeles button[aria-pressed=true],.hechos button[aria-pressed=true]{background:var(--tinta);color:#fff}
+.mesa{position:relative;padding-right:min(20%,150px)}
+.hoja{position:relative;background:#fff;padding:clamp(30px,4vw,56px) clamp(24px,3.6vw,52px) 60px;font-size:15.5px;line-height:1.78;box-shadow:0 1px 1px rgba(22,25,28,.2),0 30px 50px -30px rgba(22,25,28,.55);transform:rotate(-.7deg);min-height:510px}
+.hoja::before{content:"";position:absolute;left:0;right:0;top:46px;height:11px;background:linear-gradient(180deg,#d61a28,var(--balduque) 40%,#9a0d18)}
+.hoja::after{content:"";position:absolute;right:42px;top:14px;width:110px;height:76px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 110 76'%3E%3Cg fill='%23c1121f'%3E%3Cpath d='M55 38C38 6 6 4 8 22c2 17 30 18 47 16z'/%3E%3Cpath d='M55 38C72 6 104 4 102 22c-2 17-30 18-47 16z'/%3E%3Cpath d='M52 40 30 74l9-2 4 4 15-34zM58 40l22 34-9-2-4 4-15-34z' fill='%23a50f1a'/%3E%3C/g%3E%3Cpath d='M55 36C42 16 18 12 18 22s22 14 37 14zM55 36c13-20 37-24 37-14s-22 14-37 14z' fill='%23841019'/%3E%3Crect x='47' y='30' width='16' height='16' rx='4' fill='%23d61a28'/%3E%3C/svg%3E") center/contain no-repeat}
+.hoja h3{font:700 16px/1.4 "Caslon",serif;margin:52px 0 16px}
+.hoja p+p{margin-top:14px}
+.hoja p{color:#3c4146;text-align:justify;hyphens:auto}
+.hoja mark{background:linear-gradient(100deg,transparent .6%,var(--marca) 2%,#ffee5c 97%,transparent 99%);color:var(--tinta);cursor:pointer;padding:1px 3px;border-radius:2px}
+.hoja mark:hover{background:#ffe52e}
+.hoja mark.on{background:#ffe52e;box-shadow:0 2px 0 var(--balduque)}
+.glosa{position:absolute;right:0;bottom:-34px;width:min(330px,62%);background:var(--balduque);color:#fff;padding:22px 24px 24px;font-size:19px;line-height:1.42;transform:rotate(1.2deg);box-shadow:0 18px 30px -18px rgba(60,0,0,.7)}
+.glosa b{display:block;font:italic 400 15px/1.4 "Caslon",serif;opacity:.85;margin-bottom:8px}
+
+/* Plazos */
+.plazos{background:var(--tinta);color:#f1f2ee;padding:100px 0 84px}
+.plazos h2{max-width:11em}
+.calc{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,84px);margin-top:50px;align-items:start}
+fieldset{border:0}
+legend,.preguntas label{font-size:19px;padding-bottom:12px}
+.hechos{display:grid;gap:8px}
+.hechos button{text-align:left;border-color:#5b6166}
+.hechos button:hover{background:#25292d}
+.hechos button[aria-pressed=true]{background:var(--marca);color:var(--tinta);border-color:var(--marca)}
+.preguntas label{display:grid;gap:10px;margin-top:28px}
+.preguntas input{height:54px;background:#fff;color:var(--tinta);border:0;padding:0 14px;font-size:19px;width:min(260px,100%)}
+.dictamen{border-left:8px solid var(--balduque);padding-left:clamp(22px,3vw,44px)}
+.d-pre{font-size:19px;color:#c6cac5}
+.d-fecha{font:400 clamp(52px,6.8vw,104px)/.92 "Caslon C",serif;letter-spacing:-.02em;margin-top:8px;text-wrap:balance}
+.d-queda{margin-top:18px;font-size:23px;color:var(--marca)}
+.d-nota{margin-top:16px;max-width:31em;color:#d9dcd7}
+.aviso{margin-top:56px;font-size:15.5px;color:#a3a8a4;max-width:52em}
+
+/* Casos */
+.casos{padding-block:100px;display:grid;grid-template-columns:.7fr 1.3fr;gap:clamp(28px,5vw,84px)}
+.fichas details{border-top:1.5px solid var(--tinta)}
+.fichas details:last-child{border-bottom:1.5px solid var(--tinta)}
+.fichas summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;font:400 clamp(28px,3vw,41px)/1.05 "Caslon C",serif;padding:19px 0 20px}
+.fichas summary::-webkit-details-marker{display:none}
+.fichas summary::after{content:"";width:15px;height:15px;flex:none;align-self:center;border-right:2px solid var(--balduque);border-bottom:2px solid var(--balduque);transform:rotate(45deg) translate(-4px,-4px)}
+.fichas [open] summary::after{transform:rotate(225deg) translate(-4px,-4px)}
+.fichas p{max-width:38em;font-size:19px}
+.fichas ul{padding:14px 0 28px 20px}
+.fichas li{padding-left:4px}.fichas li::marker{color:var(--balduque)}
+
+/* Honorarios */
+.honorarios{background:var(--mesa);padding:96px 0 104px}
+.honorarios dl{margin-top:40px}
+.honorarios dl div{display:grid;grid-template-columns:1.1fr .95fr .95fr;gap:4px 28px;align-items:baseline;border-top:1px solid #a9afa9;padding:17px 0}
+.honorarios dt{font-size:21px}
+.honorarios dd{font:400 clamp(27px,2.7vw,38px)/1 "Caslon C",serif}
+.honorarios .n{font:italic 400 17px/1.4 "Caslon",serif;color:var(--gris);text-align:right}
+
+/* Despacho */
+.despacho{display:grid;grid-template-columns:.85fr 1.15fr;align-items:center}
+.despacho img{width:100%;height:min(900px,86vw);object-fit:cover}
+.desp-texto{padding:60px var(--margen) 60px clamp(28px,6vw,100px)}
+.desp-texto p{margin-top:20px;font-size:19.5px;max-width:31em}
+.datos{color:var(--gris)}
+.boton{display:inline-flex;align-items:center;min-height:54px;padding:0 28px;background:var(--balduque);color:#fff;text-decoration:none;font-size:19px}
+.boton:hover{background:#9f0d18}
+.pie{background:var(--tinta);color:#a9aeaa;font-size:15.5px;padding:28px 0}
+.pie .caja{display:flex;flex-wrap:wrap;gap:8px 30px;justify-content:space-between}
+
+@media (max-width:980px){.letra,.calc,.casos,.despacho{grid-template-columns:1fr}.despacho img{height:auto;aspect-ratio:1.15;object-position:50% 40%}.desp-texto{padding:56px var(--margen)}.letra{padding-top:44px}}
+@media (max-width:640px){
+  .cab{padding-top:20px}.cab nav{display:none}
+  .mesa{padding-right:0}
+  .hoja{min-height:0;padding-bottom:36px}.hoja p{text-align:left}
+  .glosa{position:relative;width:auto;right:auto;bottom:auto;margin:-16px -6px 0 26px}
+  .plazos,.casos,.honorarios{padding-block:70px}
+  .honorarios dl div{grid-template-columns:1fr}.honorarios .n{text-align:left}
+  .hoja::after{right:14px}.hoja h3{padding-right:64px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

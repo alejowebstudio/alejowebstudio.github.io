@@ -1,0 +1,121 @@
+@font-face{font-family:"Hedvig";src:url(../../assets/fuentes/hedvig.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Gantari";src:url(../../assets/fuentes/gantari.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--cielo:#a9c0e2;--lila:#d9d3ea;--durazno:#fbdccb;--tinta:#1c2740;--suave:#56617a;--naranja:#d9481f;--agua:#d5e7e4;--linea:#d4d9e4;--lado:clamp(20px,5.4vw,80px);--margen:max(var(--lado),calc((100vw - 1260px)/2 + var(--lado)))}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--tinta);font:400 18px/1.55 "Gantari",sans-serif}
+h1,h2,h3,p,ol,fieldset,legend{margin:0;padding:0}
+h1,h2{font-family:"Hedvig",Georgia,serif;font-weight:400;line-height:1.04;letter-spacing:-.022em;text-wrap:balance}
+h2{font-size:clamp(37px,4.7vw,64px)}
+h3{font-size:20px;font-weight:650;line-height:1.25}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--naranja);outline-offset:3px}
+.caja{max-width:1260px;margin-inline:auto;padding-inline:var(--lado)}
+.muestra{background:var(--tinta);color:#b9c2d6;font-size:14px;text-align:center;padding:7px 14px}
+.muestra a{color:#fff}
+
+.alba{position:relative;display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr);grid-template-rows:auto 1fr;min-height:min(860px,94vh);background:linear-gradient(178deg,var(--cielo) 0,var(--lila) 46%,var(--durazno) 82%,#fff0e8 100%)}
+.cab{grid-column:1;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:26px 30px 0 var(--margen)}
+.marca{font:400 29px/1 "Hedvig",serif;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.cab nav{display:flex;align-items:center;gap:22px;font-size:16px;font-weight:550}
+.cab nav a{text-decoration:none;white-space:nowrap}
+.cab nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.cab .pide{display:none}
+.alba-texto{grid-column:1;align-self:center;padding:46px 30px 60px var(--margen)}
+.pre{font-size:22px;font-weight:500}
+h1{font-size:clamp(54px,7.5vw,118px);line-height:.95;margin:12px 0 0 -.04em}
+h1 span{display:block}
+#h-hora{color:var(--naranja)}
+.sala{grid-column:2;grid-row:1/3;width:100%;height:100%;object-fit:cover;object-position:50% 78%}
+.botones{display:flex;flex-wrap:wrap;align-items:center;gap:12px 26px;margin-top:36px}
+.boton{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 30px;border:0;border-radius:28px;background:var(--tinta);color:#fff;font-weight:600;font-size:18px;text-decoration:none;cursor:pointer}
+.boton:hover{background:#0c1530}
+.boton:disabled{background:#aeb6c6;cursor:not-allowed}
+.enlace{background:none;border:0;padding:8px 0;font-weight:600;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1.5px;cursor:pointer}
+.nota{margin-top:34px;max-width:27em;color:#38445f}
+
+.visita{padding-block:110px 100px}
+.visita h2{max-width:17em}
+.regla{list-style:none;display:grid;grid-template-columns:5fr 5fr 5fr 13fr 12fr;margin-top:58px;position:relative}
+.regla::before{content:"";position:absolute;left:0;right:0;top:0;height:16px;background:repeating-linear-gradient(90deg,var(--tinta) 0 1.5px,transparent 1.5px 2.5%);opacity:.55}
+.regla li{min-width:0;padding:40px 18px 0 0;position:relative}
+.regla li::before{content:"";position:absolute;left:0;top:0;height:30px;width:3px;background:var(--naranja)}
+.regla b{font:400 27px/1 "Hedvig",serif;color:var(--naranja);white-space:nowrap}
+.regla h3{margin:12px 0 5px}
+.regla p{font-size:16.5px;color:var(--suave);line-height:1.45}
+
+.miedo{display:grid;grid-template-columns:1.25fr .75fr;background:var(--agua)}
+.miedo img{width:100%;height:100%;min-height:440px;object-fit:cover}
+.miedo-texto{padding:clamp(34px,5vw,80px);padding-right:var(--margen);align-self:center}
+.miedo h2{font-size:clamp(34px,3.7vw,52px)}
+.miedo p{margin-top:20px;font-size:19px}
+
+.precios{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(34px,7vw,110px);padding-block:110px}
+.precios p{margin-top:18px;color:var(--suave);max-width:24em}
+.precios img{margin-top:36px;width:min(320px,100%)}
+.tablas{display:grid;gap:44px}
+.precios table{border-collapse:collapse;width:100%}
+.precios caption{text-align:left;font:400 30px/1 "Hedvig",serif;padding-bottom:12px}
+.precios th{font-weight:450;text-align:left;padding:13px 0;font-size:19px}
+.precios td{text-align:right;font-weight:650;white-space:nowrap;padding-left:18px;font-size:19px;font-variant-numeric:tabular-nums}
+.precios tr{border-top:1px solid var(--linea)}
+
+.cita{background:linear-gradient(180deg,#fff0e8,var(--durazno) 40%,var(--lila));padding:104px 0 112px}
+.panel{display:grid;grid-template-columns:.95fr 1.15fr .9fr;gap:clamp(24px,3.4vw,50px);margin-top:42px}
+fieldset{border:0;min-width:0}
+legend{font-weight:650;font-size:20px;padding-bottom:14px}
+.motivos{display:grid;gap:8px}
+.panel fieldset button{background:rgba(255,255,255,.72);border:1.5px solid transparent;border-radius:12px;cursor:pointer;min-height:52px}
+.panel fieldset button:hover{border-color:var(--tinta)}
+.panel fieldset button[aria-pressed=true]{background:var(--tinta);color:#fff}
+.motivos button{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:0 16px;text-align:left;font-weight:550}
+.motivos small{font-size:15px;opacity:.75;white-space:nowrap}
+.dias{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.dias button{padding:9px 4px 10px;line-height:1.15}
+.dias b{display:block;font:400 28px/1 "Hedvig",serif;margin:3px 0 2px}
+.dias span{font-size:14.5px;display:block}
+.horas{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.horas button{font-variant-numeric:tabular-nums;font-weight:550}
+.horas p{grid-column:1/-1;color:#38445f}
+.cierre{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:18px 28px;align-items:end;border-top:1.5px solid rgba(28,39,64,.25);padding-top:26px}
+.cierre label{display:grid;gap:6px;font-weight:600;font-size:16px}
+.cierre input{height:56px;border:1.5px solid var(--tinta);border-radius:12px;background:#fff;padding:0 16px;font-size:18px;width:min(300px,78vw)}
+#resumen{flex:1 1 280px;font-size:19px;min-height:56px;display:flex;align-items:center}
+.hecho{margin-top:42px;background:#fff;border-radius:16px;padding:clamp(26px,4vw,52px);max-width:760px;outline:0}
+.hecho h3{font:400 clamp(30px,3.6vw,44px)/1.08 "Hedvig",serif;letter-spacing:-.02em;text-wrap:balance}
+.hecho>p{margin-top:16px;color:var(--suave)}
+
+.urgencia{display:grid;grid-template-columns:repeat(3,1fr);gap:34px clamp(24px,4vw,60px);padding-block:104px}
+.urgencia h2{grid-column:1/-1}
+.urgencia div{border-top:3px solid var(--naranja);padding-top:18px}
+.urgencia p{margin-top:8px;color:var(--suave)}
+.pie{background:var(--tinta);color:#c5cde0;font-size:16px;padding:44px 0}
+.pie .caja{display:flex;flex-wrap:wrap;gap:22px 56px;justify-content:space-between}
+.pie b{color:#fff;font:400 24px/1.4 "Hedvig",serif}
+.pie a{color:#fff}
+
+@media (max-width:1060px){.cab nav a:not(.pide){display:none}.cab .pide{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:22px;background:var(--tinta);color:#fff}.panel{grid-template-columns:1fr 1fr}.panel fieldset:first-child{grid-column:1/-1}.motivos{grid-template-columns:1fr 1fr}}
+@media (max-width:760px){
+  .alba{display:block;min-height:0}
+  .cab{padding:20px var(--lado) 0}
+  .alba-texto{padding:54px var(--lado) 40px}
+  h1{font-size:clamp(52px,16.5vw,92px)}
+  .sala{height:auto;aspect-ratio:1.2}
+  .visita,.precios,.urgencia{padding-block:72px}
+  .regla{display:block;margin-top:36px}
+  .regla::before{top:0;bottom:0;right:auto;width:12px;height:auto;background:repeating-linear-gradient(180deg,var(--tinta) 0 1.5px,transparent 1.5px 2.5%)}
+  .regla li{padding:0 0 26px 44px;min-height:calc(var(--m)*15px)}
+  .regla li::before{width:28px;height:3px;top:0}
+  .regla b{display:block;margin-top:-9px}
+  .regla h3{margin-top:6px}
+  .miedo,.precios,.panel,.urgencia{grid-template-columns:1fr}
+  .miedo img{min-height:0;aspect-ratio:1.35}
+  .miedo-texto{padding:44px var(--lado) 52px}
+  .precios img{display:none}
+  .motivos{grid-template-columns:1fr}
+  .cita{padding:72px 0 80px}
+  .cierre .boton,.cierre label,.cierre input{width:100%}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

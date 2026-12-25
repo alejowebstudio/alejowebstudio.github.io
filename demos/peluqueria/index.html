@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; script-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+<title>Nuca · Peluquería</title>
+<meta name="description" content="Web de ejemplo de una peluquería: precios según el largo del pelo, carta de color y agenda para elegir hueco.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f3dcdf">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fuentes/italiana.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<p class="muestra">Web de ejemplo: la peluquería es inventada. <a href="../../">Hecha por Alejo Web Studio</a></p>
+<main id="arriba">
+<section class="portada" aria-labelledby="t-portada">
+  <div class="melena" id="melena">
+    <img src="img/largo.webp" width="1200" height="1667" alt="Persona de espaldas con el pelo largo y rubio, peinado con ondas en las puntas" fetchpriority="high" draggable="false">
+    <div class="sobra"></div>
+    <div class="linea" id="linea" role="slider" tabindex="0" aria-label="Largo del pelo" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100"><span class="tirador"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M7 8l5-5 5 5M7 16l5 5 5-5"/></svg></span><b id="hasta"></b></div>
+  </div>
+  <div class="lado">
+    <header class="cab"><a class="marca" href="#arriba">Nuca</a><nav aria-label="Principal"><a href="#color">Color</a><a href="#agenda">Agenda</a><a href="#casa">Dónde</a></nav></header>
+    <div class="dicho">
+      <h1 id="t-portada">Por detrás también se te ve.</h1>
+      <p>Mueve la línea hasta donde te llega el pelo. Aquí se cobra por largo, no por si eres hombre o mujer.</p>
+      <table><caption id="cap"></caption><tbody id="tarifa"></tbody></table>
+      <a class="boton" href="#agenda">Ver huecos</a>
+    </div>
+  </div>
+</section>
+
+<section class="color" id="color" aria-labelledby="t-color">
+  <div class="cab-color"><h2 id="t-color">Carta de color</h2><p>El número de la caja, lo que cuesta y cada cuánto tendrás que volver. Mejor saberlo antes.</p></div>
+  <div class="mechones" id="mechones"></div>
+</section>
+
+<section class="agenda" id="agenda" aria-labelledby="t-agenda">
+  <div class="ag-lado"><h2 id="t-agenda">Coge un hueco en la agenda</h2>
+    <label>Vengo a<select id="servicio"></select></label>
+    <div class="dias" id="dias" role="group" aria-label="Día"></div>
+    <p class="elegido" id="elegido" role="status"></p>
+    <a class="boton" id="pedir" target="_blank" rel="noopener" href="#">Pedirlo por WhatsApp</a>
+  </div>
+  <div class="hoja" id="hoja"></div>
+</section>
+
+<section class="casa" id="casa" aria-labelledby="t-casa">
+  <img src="img/lavado.webp" width="1400" height="875" loading="lazy" alt="Fila de sillones negros con lavacabezas de porcelana">
+  <div class="casa-texto"><h2 id="t-casa">En el lavacabezas no se vende nada</h2><p>Ni champú, ni mascarilla. Si a tu pelo le hace falta algo, te lo decimos en el espejo y lo compras donde quieras.</p></div>
+</section>
+<section class="datos">
+  <img src="img/espejo.webp" width="1400" height="934" loading="lazy" alt="Un espejo redondo refleja los sillones del salón">
+  <dl><div><dt>Dónde</dt><dd>Carrer de les Agulles, 5</dd></div><div><dt>Cuándo</dt><dd>De martes a viernes, 10:00 – 19:00<br>Sábados, 9:30 – 15:00</dd></div><div><dt>Si no te convence</dt><dd>Vuelve antes de una semana y lo retocamos gratis.</dd></div></dl>
+</section>
+</main>
+<footer class="pie"><p>Nuca, peluquería</p><p><a href="../../">Web de ejemplo de Alejo Web Studio</a></p></footer>
+<script src="nuca.js"></script>
+</body>
+</html>
