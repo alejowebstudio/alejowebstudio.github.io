@@ -25,7 +25,7 @@ const busca = (id) => PRODUCTOS.find((p) => p.id === id);
     const l = el("span", "rot"); l.append(el("b", "", p.n), el("span", "", "$" + p.p)); const q = el("span", "hay"); p.t.forEach((x) => { const i = el(p.no.includes(x) ? "s" : "i", "", x); if (p.no.includes(x)) i.title = "Agotada"; q.append(i); });
     b.append(im, l, q); w.append(b);
   });
-  if (c === "gorras") { const d = el("div", "carril texto"); d.append(el("p", "grande", "Sudadera, baggy y gorra."), el("p", "", "Si te llevas las tres, el envío va por nuestra cuenta.")); w.append(d); }
+  if (c === "gorras") { const d = el("div", "carril texto"); d.append(el("p", "grande", "Hoodie, baggy y gorra."), el("p", "", "Si te llevas las tres, el envío va por nuestra cuenta.")); w.append(d); }
   $("#catalogo").append(s);
 });
 document.querySelectorAll("[data-ver]").forEach((b) => (b.onclick = () => abre(b.dataset.ver)));

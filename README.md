@@ -1,45 +1,40 @@
 # Alejo Web Studio
 
-**Webs rápidas y seguras para pequeños negocios de Latinoamérica**: informativas o con funciones dinámicas (catálogo editable, formularios, reservas y citas). Clínicas, veterinarias, talleres, restaurantes y comercios.
+[![Una calle con las webs de ejemplo, de noche](img/og.png)](https://alejowebstudio.github.io/)
 
-🌐 **[alejowebstudio.github.io](https://alejowebstudio.github.io)** · ✉️ alejo.webstudio@gmail.com · 📷 [Instagram](https://www.instagram.com/alejowebstudio/) · 👍 [Facebook](https://www.facebook.com/profile.php?id=61595112646783)
+Hago webs para negocios pequeños. Este repositorio es mi propia web: **[alejowebstudio.github.io](https://alejowebstudio.github.io/)**
 
----
+## Ocho ejemplos
 
-## Cómo trabajamos
+Los negocios son inventados. Las webs funcionan: cada una tiene su letra, sus fotos y algo útil que probar.
 
-1. **Maqueta gratis en 48 horas.** Si no te convence, no pagas nada.
-2. **Resumen por escrito** con lo que incluye, el precio y el plazo.
-3. **50 % para empezar, 50 % al terminar**, antes de publicar.
-4. **La web es tuya.** El dominio queda a tu nombre y te entregamos todos los archivos.
+| Negocio | Qué es | Qué hace |
+|---|---|---|
+| [Fonda La Comadre](https://alejowebstudio.github.io/demos/restaurante/) | Restaurante | menú en tres idiomas y reserva |
+| [Ruedamaestra](https://alejowebstudio.github.io/demos/taller/) | Taller | lee los números de tu rueda y da el precio |
+| [Dental Albor](https://alejowebstudio.github.io/demos/dental/) | Clínica dental | primer hueco libre y cita al calendario |
+| [Valdés & Ruano](https://alejowebstudio.github.io/demos/abogados/) | Abogados | traduce una carta legal y cuenta los plazos |
+| [Lunares](https://alejowebstudio.github.io/demos/veterinaria/) | Veterinaria | calendario de vacunas del cachorro |
+| [Tostadero Cumbre](https://alejowebstudio.github.io/demos/tienda/) | Tienda de café | catálogo por altitud, carrito y pedido |
+| [Asfalto](https://alejowebstudio.github.io/demos/catalogo-ropa/) | Tienda de ropa | tallas a medida, carrito y pedido por WhatsApp |
+| [Nuca](https://alejowebstudio.github.io/demos/peluqueria/) | Peluquería | precio según el largo del pelo y agenda |
 
-## Precios (USD, pago único, iguales para todos los países)
+## Lo demás
 
-| Servicio | Precio |
-|---|---|
-| Renovar tu web | 60 |
-| Web informativa | 75 |
-| Web con funciones dinámicas | desde 110 |
-| Tienda online o aplicación web | presupuesto a medida |
+- [Precios](https://alejowebstudio.github.io/precios/), con calculadora
+- [Herramientas gratis](https://alejowebstudio.github.io/herramientas/): QR de WhatsApp, vista previa en Google y test de tu web
+- [Kit de recordatorios de citas](https://alejowebstudio.github.io/automatizaciones/recordatorios-citas/) para Google Sheets, con el código abierto
+- [Condiciones de trabajo](https://alejowebstudio.github.io/condiciones/)
 
-Pago con PayPal, Payoneer o Binance Pay (USDT). Condiciones completas: [alejowebstudio.github.io/condiciones](https://alejowebstudio.github.io/condiciones/).
+## Cómo está hecha
 
-## Qué hay en este repositorio
+- HTML, CSS y JavaScript sin librerías ni programas que actualizar.
+- Letras y fotos servidas desde aquí: no se carga nada de otros sitios, no hay cookies y no se sigue a nadie.
+- La calle de la portada cambia de cielo según la hora de quien la visita. Se puede forzar con `?cielo=dia`, `?cielo=tarde` o `?cielo=noche`.
+- Se maneja con teclado y respeta a quien pide menos movimiento.
 
-| Carpeta | Contenido |
-|---|---|
-| `index.html` | Página principal |
-| `assets/site.css` | Estilos compartidos (modo claro y oscuro) |
-| `demos/` | Seis webs de ejemplo de negocios ficticios, cada una con un estilo: [clínica dental con reservas](https://alejowebstudio.github.io/demos/dental/), [tienda online con carrito](https://alejowebstudio.github.io/demos/tienda/), [estudio jurídico](https://alejowebstudio.github.io/demos/abogados/), [veterinaria](https://alejowebstudio.github.io/demos/veterinaria/), [taller](https://alejowebstudio.github.io/demos/taller/) y [restaurante](https://alejowebstudio.github.io/demos/restaurante/) |
-| `herramientas/` | [Herramientas gratis](https://alejowebstudio.github.io/herramientas/): enlace y QR de WhatsApp, vista previa en Google y test de tu web |
-| `automatizaciones/` | Servicios de automatización y el [kit de recordatorios de citas](https://alejowebstudio.github.io/automatizaciones/recordatorios-citas/) (Google Sheets + Apps Script), con código abierto |
-| `condiciones/` | Pagos, plazos, cambios, devoluciones y privacidad |
+Fotos y letras: [créditos](CREDITOS.md).
 
-## Técnica
+## Contacto
 
-- HTML y CSS estáticos, sin base de datos ni servidor: no hay nada que hackear. El JavaScript (calculadora, comparador, herramientas y demos) se sirve desde el propio sitio, sin librerías externas.
-- Política de seguridad de contenido (CSP) que solo permite scripts propios.
-- Sin cookies ni rastreadores.
-- Publicada con GitHub Pages y HTTPS.
-
-© 2026 Alejo Web Studio
+[alejo.webstudio@gmail.com](mailto:alejo.webstudio@gmail.com) · [Instagram](https://www.instagram.com/alejowebstudio/) · [Facebook](https://www.facebook.com/profile.php?id=61595112646783)

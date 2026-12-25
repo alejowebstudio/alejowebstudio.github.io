@@ -1,14 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://alejowebstudio.github.io/</loc></url>
-<url><loc>https://alejowebstudio.github.io/condiciones/</loc></url>
-<url><loc>https://alejowebstudio.github.io/automatizaciones/</loc></url>
-<url><loc>https://alejowebstudio.github.io/automatizaciones/recordatorios-citas/</loc></url>
-<url><loc>https://alejowebstudio.github.io/demos/veterinaria/</loc></url>
-<url><loc>https://alejowebstudio.github.io/demos/taller/</loc></url>
-<url><loc>https://alejowebstudio.github.io/demos/restaurante/</loc></url>
-<url><loc>https://alejowebstudio.github.io/herramientas/</loc></url>
-<url><loc>https://alejowebstudio.github.io/demos/dental/</loc></url>
-<url><loc>https://alejowebstudio.github.io/demos/tienda/</loc></url>
-<url><loc>https://alejowebstudio.github.io/demos/abogados/</loc></url>
+<url><loc>https://alejowebstudio.github.io/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://alejowebstudio.github.io/precios/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://alejowebstudio.github.io/automatizaciones/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://alejowebstudio.github.io/automatizaciones/recordatorios-citas/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://alejowebstudio.github.io/herramientas/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://alejowebstudio.github.io/condiciones/</loc><lastmod>2026-12-25</lastmod></url>
 </urlset>
